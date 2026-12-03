@@ -14,7 +14,11 @@ I enjoy working with Java, Python, databases and AI-powered applications.
 - Open to learning, collaboration and software development opportunities
 
 ---
+## 📄 Resume
 
+[![View Resume](https://img.shields.io/badge/Download-My_Resume-blue?style=for-the-badge&logo=adobeacrobatreader)](./Vishwash_Srivastava_Resume.pdf)
+
+---
 ## Tech Stack
 
 ### Programming Languages
